@@ -4,9 +4,24 @@
 
 ## Ekran Görüntüleri
 
-| Ana Menü | Oynanış | Oyun Sonu / Skor |
-| :---: | :---: | :---: |
-| ![Ana Menü](screenshots/menu.png) | ![Oynanış](screenshots/gameplay1.png) ![Oynanış](screenshots/gameplay2.png)  ![Oynanış](screenshots/gameplay3.png)| ![Oyun Sonu](screenshots/gameover.png) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Ana Menü</th>
+      <th align="center" colspan="3">Oynanış</th>
+      <th align="center">Oyun Sonu / Skor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="screenshots/menu.png" alt="Ana Menü" width="160"></td>
+      <td align="center"><img src="screenshots/gameplay1.png" alt="Oynanış 1" width="170"></td>
+      <td align="center"><img src="screenshots/gameplay2.png" alt="Oynanış 2" width="165"></td>
+      <td align="center"><img src="screenshots/gameplay3.png" alt="Oynanış 3" width="175"></td>
+      <td align="center"><img src="screenshots/gameover.png" alt="Oyun Sonu" width="160"></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Özellikler
 
@@ -22,4 +37,4 @@
 - **flame_audio** (`^2.12.1`) — Ses efektleri ve ses oynatma
 - **cupertino_icons** (`^1.0.8`) — İkon desteği
 
-*Not*: Proje paket adı kodlarda *okul_odev* olarak geçmektedir.
+> **Not:** Proje eğitim amaçlı geliştirildiği için kaynak kodlarda ve `pubspec.yaml` dosyasında paket adı `okul_odev` olarak tanımlanmıştır.
