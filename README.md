@@ -37,4 +37,23 @@
 - **flame_audio** (`^2.12.1`) — Ses efektleri ve ses oynatma
 - **cupertino_icons** (`^1.0.8`) — İkon desteği
 
+## Kurulum ve Çalıştırma
+
+Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
+
+```bash
+# Depoyu klonlayın
+git clone https://github.com/ardadmry/flutter-flappy-bird.git
+
+# Proje dizinine gidin
+cd flutter-flappy-bird
+
+# Gerekli paketleri yükleyin
+flutter pub get
+
+# Uygulamayı başlatın
+flutter run
+```
+
+
 > **Not:** Proje eğitim amaçlı geliştirildiği için kaynak kodlarda ve `pubspec.yaml` dosyasında paket adı `okul_odev` olarak tanımlanmıştır.
